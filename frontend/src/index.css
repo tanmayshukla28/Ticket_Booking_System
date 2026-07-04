@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ink text-stub font-body;
+}
+
+.font-display {
+  letter-spacing: 0.03em;
+}
